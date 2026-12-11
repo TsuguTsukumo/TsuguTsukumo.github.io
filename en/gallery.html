@@ -18,61 +18,74 @@
     <link rel="icon" href="/favicon.png" type="image/png">
     <link rel="stylesheet" href="/styles.css">
     <script src="/script.js" defer></script>
+    <script src="/navigation.js" defer></script>
   </head>
   <body class="gallery-page">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
-      <nav class="site-nav shell" aria-label="Main navigation">
+      <div class="top-bar">
         <a class="brand" href="/en/">Tsuguhiro Tsukumo</a>
-        <ul class="nav-links">
+        <div class="top-controls">
+          <button class="menu-toggle materia-control" type="button" aria-expanded="false" aria-controls="site-menu" hidden>Menu</button>
+          <a class="language-link materia-control" href="/gallery.html" lang="ja" hreflang="ja">日本語</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="workspace-layout">
+      <nav class="sidebar-menu materia-window" id="site-menu" aria-label="Site navigation">
+        <p class="sidebar-heading">Portfolio</p>
+        <ul class="menu-list">
+          <li><a href="/en/">Overview</a></li>
           <li><a href="/en/#research">Research</a></li>
-          <li><a href="/en/#publications">Publications</a></li>
+          <li><a href="/en/#outputs">Research output</a></li>
           <li><a href="/en/gallery.html" aria-current="page">Photos</a></li>
           <li><a href="/en/#contact">Contact</a></li>
         </ul>
-        <a class="language-link" href="/gallery.html" hreflang="ja" lang="ja">日本語</a>
       </nav>
-    </header>
 
-    <main id="main-content" class="shell" tabindex="-1">
-      <div class="gallery-intro">
-        <h1>Photos</h1>
-      </div>
-      <ul class="gallery-photos" id="gallery-slider">
-        <li class="gallery-photo">
-          <figure>
-            <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2017.58.44.jpg">
-              <img src="/assets/gallery-1.webp" width="1280" height="960" alt="Conference stage with a lectern beneath a large projection screen">
-            </a>
-            <figcaption class="gallery-caption">Presentation hall at IEEE EMBC 2025</figcaption>
-          </figure>
-        </li>
-        <li class="gallery-photo">
-          <figure>
-            <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2018.22.24.jpg">
-              <img src="/assets/gallery-2.webp" width="1280" height="960" alt="Three people standing outside the entrance to IEEE EMBC 2025">
-            </a>
-            <figcaption class="gallery-caption">Outside the IEEE EMBC 2025 venue in Copenhagen</figcaption>
-          </figure>
-        </li>
-        <li class="gallery-photo">
-          <figure>
-            <a class="gallery-photo-link" href="/gallery-photos/DSC01083.JPG">
-              <img src="/assets/gallery-3.webp" width="1280" height="853" loading="lazy" alt="Tsuguhiro Tsukumo holding a certificate in front of a dark curtain">
-            </a>
-            <figcaption class="gallery-caption">Outstanding Paper Presentation Award, 2024</figcaption>
-          </figure>
-        </li>
-        <li class="gallery-photo">
-          <figure>
-            <a class="gallery-photo-link" href="/gallery-photos/IMG_1524.jpeg">
-              <img src="/assets/portrait.webp" width="640" height="800" loading="lazy" alt="Tsuguhiro Tsukumo seated in a light purple shirt">
-            </a>
-            <figcaption class="gallery-caption">Portrait</figcaption>
-          </figure>
-        </li>
-      </ul>
-    </main>
+      <main id="main-content" class="workspace-main" tabindex="-1">
+        <header class="workspace-intro materia-window">
+            <h1>Photos</h1>
+        </header>
+        <div class="gallery-window workspace-stage content-stage materia-window">
+          <ul class="gallery-photos" id="gallery-slider">
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2017.58.44.jpg">
+                  <img src="/assets/gallery-1.webp" width="1280" height="960" alt="Conference stage with a lectern beneath a large projection screen">
+                </a>
+                <figcaption class="gallery-caption">Presentation hall at IEEE EMBC 2025</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2018.22.24.jpg">
+                  <img src="/assets/gallery-2.webp" width="1280" height="960" alt="Three people standing outside the entrance to IEEE EMBC 2025">
+                </a>
+                <figcaption class="gallery-caption">Outside the IEEE EMBC 2025 venue in Copenhagen</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/DSC01083.JPG">
+                  <img src="/assets/gallery-3.webp" width="1280" height="853" loading="lazy" alt="Tsuguhiro Tsukumo holding a certificate in front of a dark curtain">
+                </a>
+                <figcaption class="gallery-caption">Outstanding Paper Presentation Award, 2024</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/IMG_1524.jpeg">
+                  <img src="/assets/portrait.webp" width="640" height="800" loading="lazy" alt="Tsuguhiro Tsukumo seated in a light purple shirt">
+                </a>
+                <figcaption class="gallery-caption">Portrait</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </main>
+    </div>
 
     <dialog class="gallery-dialog" id="photo-viewer" aria-labelledby="photo-viewer-heading">
       <div class="gallery-dialog-heading">

@@ -18,61 +18,74 @@
     <link rel="icon" href="/favicon.png" type="image/png">
     <link rel="stylesheet" href="/styles.css">
     <script src="/script.js" defer></script>
+    <script src="/navigation.js" defer></script>
   </head>
   <body class="gallery-page">
     <a class="skip-link" href="#main-content">本文へ移動</a>
     <header class="site-header">
-      <nav class="site-nav shell" aria-label="メインナビゲーション">
+      <div class="top-bar">
         <a class="brand" href="/">白 承容</a>
-        <ul class="nav-links">
+        <div class="top-controls">
+          <button class="menu-toggle materia-control" type="button" aria-expanded="false" aria-controls="site-menu" hidden>メニュー</button>
+          <a class="language-link materia-control" href="/en/gallery.html" lang="en" hreflang="en">English</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="workspace-layout">
+      <nav class="sidebar-menu materia-window" id="site-menu" aria-label="サイト内ナビゲーション">
+        <p class="sidebar-heading">ポートフォリオ</p>
+        <ul class="menu-list">
+          <li><a href="/">概要</a></li>
           <li><a href="/#research">研究</a></li>
-          <li><a href="/#publications">論文</a></li>
+          <li><a href="/#outputs">研究業績</a></li>
           <li><a href="/gallery.html" aria-current="page">写真</a></li>
           <li><a href="/#contact">連絡先</a></li>
         </ul>
-        <a class="language-link" href="/en/gallery.html" hreflang="en" lang="en">English</a>
       </nav>
-    </header>
 
-    <main id="main-content" class="shell" tabindex="-1">
-      <div class="gallery-intro">
-        <h1>写真</h1>
-      </div>
-      <ul class="gallery-photos" id="gallery-slider">
-        <li class="gallery-photo">
-          <figure>
-            <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2017.58.44.jpg">
-              <img src="/assets/gallery-1.webp" width="1280" height="960" alt="大きなスクリーンと演台のある学会のステージ">
-            </a>
-            <figcaption class="gallery-caption">IEEE EMBC 2025の発表会場</figcaption>
-          </figure>
-        </li>
-        <li class="gallery-photo">
-          <figure>
-            <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2018.22.24.jpg">
-              <img src="/assets/gallery-2.webp" width="1280" height="960" alt="IEEE EMBC 2025の会場入口で並ぶ3人">
-            </a>
-            <figcaption class="gallery-caption">IEEE EMBC 2025の会場前（コペンハーゲン）</figcaption>
-          </figure>
-        </li>
-        <li class="gallery-photo">
-          <figure>
-            <a class="gallery-photo-link" href="/gallery-photos/DSC01083.JPG">
-              <img src="/assets/gallery-3.webp" width="1280" height="853" loading="lazy" alt="黒いカーテンの前で賞状を手にする白 承容">
-            </a>
-            <figcaption class="gallery-caption">優秀論文発表賞（2024年）</figcaption>
-          </figure>
-        </li>
-        <li class="gallery-photo">
-          <figure>
-            <a class="gallery-photo-link" href="/gallery-photos/IMG_1524.jpeg">
-              <img src="/assets/portrait.webp" width="640" height="800" loading="lazy" alt="薄紫色のシャツを着て座る白 承容">
-            </a>
-            <figcaption class="gallery-caption">ポートレート</figcaption>
-          </figure>
-        </li>
-      </ul>
-    </main>
+      <main id="main-content" class="workspace-main" tabindex="-1">
+        <header class="workspace-intro materia-window">
+            <h1>写真</h1>
+        </header>
+        <div class="gallery-window workspace-stage content-stage materia-window">
+          <ul class="gallery-photos" id="gallery-slider">
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2017.58.44.jpg">
+                  <img src="/assets/gallery-1.webp" width="1280" height="960" alt="大きなスクリーンと演台のある学会のステージ">
+                </a>
+                <figcaption class="gallery-caption">IEEE EMBC 2025の発表会場</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2018.22.24.jpg">
+                  <img src="/assets/gallery-2.webp" width="1280" height="960" alt="IEEE EMBC 2025の会場入口で並ぶ3人">
+                </a>
+                <figcaption class="gallery-caption">IEEE EMBC 2025の会場前（コペンハーゲン）</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/DSC01083.JPG">
+                  <img src="/assets/gallery-3.webp" width="1280" height="853" loading="lazy" alt="黒いカーテンの前で賞状を手にする白 承容">
+                </a>
+                <figcaption class="gallery-caption">優秀論文発表賞（2024年）</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/IMG_1524.jpeg">
+                  <img src="/assets/portrait.webp" width="640" height="800" loading="lazy" alt="薄紫色のシャツを着て座る白 承容">
+                </a>
+                <figcaption class="gallery-caption">ポートレート</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </main>
+    </div>
 
     <dialog class="gallery-dialog" id="photo-viewer" aria-labelledby="photo-viewer-heading">
       <div class="gallery-dialog-heading">
