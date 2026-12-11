@@ -1,66 +1,115 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Photo Gallery | Tsukumo Tsuguhiro</title>
-    <meta
-      name="description"
-      content="研究活動や人物像が伝わる写真をまとめたギャラリーページ。ポートレートを中心に、今後の研究記録も追加できる構成です。"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,800&family=Space+Grotesk:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>写真 | 白 承容（Tsuguhiro Tsukumo）</title>
+    <meta name="description" content="白 承容（Tsuguhiro Tsukumo）の写真。IEEE EMBC 2025の会場、受賞時の記念写真、ポートレート。">
+    <link rel="canonical" href="https://tsugutsukumo.github.io/gallery.html">
+    <link rel="alternate" hreflang="ja" href="https://tsugutsukumo.github.io/gallery.html">
+    <link rel="alternate" hreflang="en" href="https://tsugutsukumo.github.io/en/gallery.html">
+    <link rel="alternate" hreflang="x-default" href="https://tsugutsukumo.github.io/gallery.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:title" content="写真 | 白 承容（Tsuguhiro Tsukumo）">
+    <meta property="og:description" content="IEEE EMBC 2025の会場、受賞時の記念写真、ポートレート。">
+    <meta property="og:url" content="https://tsugutsukumo.github.io/gallery.html">
+    <meta property="og:image" content="https://tsugutsukumo.github.io/assets/gallery-1.webp">
+    <link rel="icon" href="/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/script.js" defer></script>
+    <script src="/navigation.js" defer></script>
   </head>
   <body class="gallery-page">
-    <div class="noise"></div>
-    <header class="hero page-hero">
-      <nav class="nav">
-        <a class="brand brand-link" href="index.html"><span class="name-en">Tsukumo Tsuguhiro</span> / 白 承容</a>
-        <div class="nav-links">
-          <a href="index.html">Home</a>
-          <a href="index.html#research">Research</a>
-          <a href="gallery.html" class="is-current">Gallery</a>
-          <a href="index.html#contact" class="btn">Contact</a>
+    <a class="skip-link" href="#main-content">本文へ移動</a>
+    <header class="site-header">
+      <div class="top-bar">
+        <a class="brand" href="/">白 承容</a>
+        <div class="top-controls">
+          <button class="menu-toggle materia-control" type="button" aria-expanded="false" aria-controls="site-menu" hidden>メニュー</button>
+          <a class="language-link materia-control" href="/en/gallery.html" lang="en" hreflang="en">English</a>
         </div>
-      </nav>
+      </div>
     </header>
 
-    <main>
-      <section class="section" id="gallery-slider">
-        <div class="section-head" data-animate>
-          <h2>Photos</h2>
+    <div class="workspace-layout">
+      <nav class="sidebar-menu materia-window" id="site-menu" aria-label="サイト内ナビゲーション">
+        <p class="sidebar-heading">ポートフォリオ</p>
+        <ul class="menu-list">
+          <li><a href="/">概要</a></li>
+          <li><a href="/#research">研究</a></li>
+          <li><a href="/#outputs">研究業績</a></li>
+          <li><a href="/gallery.html" aria-current="page">写真</a></li>
+          <li><a href="/#contact">連絡先</a></li>
+        </ul>
+      </nav>
+
+      <main id="main-content" class="workspace-main" tabindex="-1">
+        <header class="workspace-intro materia-window">
+            <h1>写真</h1>
+        </header>
+        <div class="gallery-window workspace-stage content-stage materia-window">
+          <ul class="gallery-photos" id="gallery-slider">
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2017.58.44.jpg">
+                  <img src="/assets/gallery-1.webp" width="1280" height="960" alt="大きなスクリーンと演台のある学会のステージ">
+                </a>
+                <figcaption class="gallery-caption">IEEE EMBC 2025の発表会場</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/2025-07-15%2018.22.24.jpg">
+                  <img src="/assets/gallery-2.webp" width="1280" height="960" alt="IEEE EMBC 2025の会場入口で並ぶ3人">
+                </a>
+                <figcaption class="gallery-caption">IEEE EMBC 2025の会場前（コペンハーゲン）</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/DSC01083.JPG">
+                  <img src="/assets/gallery-3.webp" width="1280" height="853" loading="lazy" alt="黒いカーテンの前で賞状を手にする白 承容">
+                </a>
+                <figcaption class="gallery-caption">優秀論文発表賞（2024年）</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-photo">
+              <figure>
+                <a class="gallery-photo-link" href="/gallery-photos/IMG_1524.jpeg">
+                  <img src="/assets/portrait.webp" width="640" height="800" loading="lazy" alt="薄紫色のシャツを着て座る白 承容">
+                </a>
+                <figcaption class="gallery-caption">ポートレート</figcaption>
+              </figure>
+            </li>
+          </ul>
         </div>
+      </main>
+    </div>
 
-        <div class="gallery-slider" data-animate data-gallery-slider>
-          <div class="gallery-frame card" data-gallery-frame>
-            <img class="gallery-slide-image" data-gallery-image alt="" />
-          </div>
+    <dialog class="gallery-dialog" id="photo-viewer" aria-labelledby="photo-viewer-heading">
+      <div class="gallery-dialog-heading">
+        <h2 id="photo-viewer-heading">写真</h2>
+        <form method="dialog">
+          <button class="gallery-close" autofocus>閉じる</button>
+        </form>
+      </div>
+      <div class="gallery-stage">
+        <img src="/assets/gallery-1.webp" alt="">
+      </div>
+      <div class="gallery-controls">
+        <button type="button" data-gallery-prev>前の写真</button>
+        <p class="gallery-position" role="status"></p>
+        <button type="button" data-gallery-next>次の写真</button>
+      </div>
+      <a class="gallery-full-size">原寸の写真を開く</a>
+    </dialog>
 
-          <div class="gallery-empty" data-gallery-empty hidden>
-            <code>gallery-photos/</code> に画像が見つかりませんでした。
-          </div>
-
-          <div class="gallery-controls" data-gallery-controls>
-            <button type="button" class="gallery-button" data-gallery-prev>Prev</button>
-            <p class="gallery-status">
-              <span data-gallery-index>0 / 0</span>
-            </p>
-            <button type="button" class="gallery-button" data-gallery-next>Next</button>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <p>© 2024 <span class="name-en">Tsukumo Tsuguhiro</span> / 白 承容. Crafted with clarity and curiosity.</p>
-      <a href="index.html">Back to portfolio</a>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>白 承容</p>
+        <a href="/">プロフィールへ</a>
+      </div>
     </footer>
-
-    <script src="script.js"></script>
   </body>
 </html>
